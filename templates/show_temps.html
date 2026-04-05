@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title> Current Temperature</title>
+	</head>
+	<body>
+	 <ul>
+	 	<h2> Current temperature in US cities</h2>
+	 	{% for city, temp in city_temps.items() %}
+	 	<li>{{city}}: {{temp}}</li>
+	 	{% endfor %}
+	 </ul>
+	</body>
+
+</html>
